@@ -17,15 +17,11 @@ A turn-based combat simulator programmed in **Python**, designed to practice pro
 
 ## 🛠 Cómo ejecutarlo / How to run
 1. Asegúrate de tener instalado Python. / Make sure you have Python installed.
-2. Clona el repositorio: / Clone the repository:
+2. Descarga los archivos o clona el repositorio desde el botón verde **"Code"** en la parte superior de esta página. / Download the files or clone the repository using the green **"Code"** button at the top of this page.
+3. Una vez en la carpeta del proyecto, ejecuta el juego y diviértete: / Once in the project folder, run the game and have fun:
    ```bash
-   git clone [https://github.com/tu-usuario/boxeo-python.git](https://github.com/tu-usuario/boxeo-python.git)
-   ```
-4.  Ejecuta el juego y diviértete: / Run the game and have fun:
+   python main.py
 
-    ```bash
-    python main.py
-    ```
     
 Desarrollado como parte de mi formación en Desarrollo de Software.
 Developed as part of my Software Development training.
